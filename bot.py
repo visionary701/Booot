@@ -155,7 +155,6 @@ def format_ad_caption(data: dict) -> str:
     username = data.get("username", "")
     extra = data.get("extra", "Yo'q")
     return (
-        f"Rasm:\n"
         f"Narxi: {price}\n"
         f"Google va Game center: {google}\n"
         f"Murojaat: {username}\n"
